@@ -1,0 +1,7 @@
+rom/
+work/
+build/
+__pycache__/
+*.pyc
+tools/mesen/
+tools/skill/

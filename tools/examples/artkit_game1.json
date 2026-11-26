@@ -1,0 +1,50 @@
+{
+  "_comment": "Game 1 picture labels.  The screenshots and the badge dump are made with the emulator and are not in git: sweets list and results screen from the title menu, weighing screen and 'start' pop-up from sweets making (pancake), recipe screen before cooking (badge).",
+  "out": "work/art",
+  "pictures": {
+    "sweets": {
+      "original": {"map": {"tiles": "90", "map": "93", "col": 0, "row": 0, "w": 14, "h": 22, "pad": 1}},
+      "size": [176, 128],
+      "shot": "work/shots/list.png", "at": [16, 32],
+      "preview": {"window": 104, "clear": [19, 137]}
+    },
+    "header_make": {
+      "original": {"map": {"tiles": "90", "map": "90", "col": 4, "row": 0, "w": 12, "h": 3}},
+      "size": [24, 96],
+      "shot": "work/shots/list.png", "at": [32, 0]
+    },
+    "header_score": {
+      "original": {"map": {"tiles": "98", "map": "98", "col": 4, "row": 0, "w": 12, "h": 3}},
+      "size": [24, 96],
+      "shot": "work/shots/score.png", "at": [32, 0]
+    },
+    "activities": {
+      "original": {"map": {"tiles": "98", "map": "9B", "col": 0, "row": 0, "w": 12, "h": 26}},
+      "size": [208, 96],
+      "shot": "work/shots/score.png", "at": [8, 32],
+      "preview": {"window": 104, "clear": [8, 104]}
+    },
+    "ingredients": {
+      "original": {"table": {"tiles": "20", "offset": "0x413E6", "w": 10, "h": 2, "row_step": 12, "item_step": 24, "count": 10}},
+      "size": [16, 80],
+      "shot": "work/shots/weigh.png", "at": [24, 0]
+    },
+    "tadaima": {
+      "original": {"map": {"tiles": "20", "map": "20", "col": 3, "row": 2, "w": 7, "h": 2}},
+      "size": [16, 56],
+      "shot": "work/shots/weigh.png", "at": [24, 16]
+    },
+    "popups": {
+      "original": {"sheet": {"tiles": "22", "items": [[64, 6], [76, 7], [90, 8], [106, 10]]}},
+      "size": [16, null], "max_width": 80,
+      "shot": "work/shots/start.png", "at": [52, 56], "colours_item": 1, "transparent": true,
+      "preview": {"shot": "work/shots/egg.png", "center": 80}
+    },
+    "badge": {
+      "original": {"dump": {"dir": "work/shots/badge", "below": 60}},
+      "size": [32, 48],
+      "shot": "work/shots/badge.png", "at": [80, -4], "transparent": true,
+      "preview": {"shot": "work/shots/title_bar.png", "at": [112, 0]}
+    }
+  }
+}
